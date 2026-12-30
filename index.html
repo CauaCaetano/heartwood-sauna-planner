@@ -1,0 +1,21 @@
+<!doctype html><html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Choose your sauna | Heartwood Saunas</title><meta name="description" content="See each Heartwood sauna warm up in live 3D, sit on the bench and stand it in a garden at true size.">
+<meta property="og:title" content="Light the stove at quarter to six. Sit down at seven."><meta property="og:description" content="See each Heartwood sauna warm up in live 3D, sit on the bench and stand it in a garden at true size."><meta property="og:image" content="https://cauacaetano.github.io/heartwood-sauna-planner/previa.jpg"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="brasa.webp"><link rel="preload" href="j.woff2" as="font" type="font/woff2" crossorigin><link rel="stylesheet" href="s.css"></head><body><main>
+<div id="abre">
+<div id="alto">
+<section id="palco" aria-label="Sauna in 3D"><canvas id="tela" role="img" tabindex="0"></canvas>
+<header><a class="logo" href="#abre" aria-label="Heartwood"></a></header>
+<h1><span id="t1">Light the stove</span> <span id="t2">at quarter to six.</span> <span id="t3">Sit down at seven.</span></h1>
+<p id="falha" hidden>This browser can't show the 3D view. The plans and the form still work.</p></section>
+<div id="regua"><div id="trilho"><div id="marcas" aria-hidden="true"></div><img id="brasa" src="brasa.webp" alt="" width="180" height="180"><input id="hora" type="range" min="0" max="75" step="1" value="0" aria-label="Minutes since the stove was lit"></div></div>
+</div>
+<div id="opcoes"><div role="group" aria-label="Stove"><b>Stove</b><button type="button" data-f="1">Wood-fired</button><button type="button" data-f="0">Electric</button></div><div role="group" aria-label="Bench"><b>Bench</b><button type="button" data-d="0">Outside</button><button type="button" data-d="1">Sit inside</button></div></div>
+<section id="fila" aria-label="Seven saunas at the same scale"></section>
+</div>
+<section id="medidas"><figure><svg id="planta" role="img"></svg></figure><div id="lista"><h2 id="nome"></h2><dl></dl><p id="obs"></p></div></section>
+<section id="jardim"><canvas role="img"></canvas><h2>In your own garden.</h2><p class="gira"><button type="button" data-vira="-1">Turn left</button><button type="button" data-vira="1">Turn right</button></p></section>
+<section id="pede"><div><h2>Ask Heartwood for this sauna</h2><p id="resumo"></p></div>
+<form data-to="info@heartwoodsaunas.com"><label><span>Name</span><input name="nome" autocomplete="name" required></label><label><span>Email</span><input name="mail" type="email" autocomplete="email" required></label><label><span>Phone</span><input name="tel" type="tel" autocomplete="tel"></label><label><span>Postcode</span><input name="cep" autocomplete="postal-code" required></label><label><span>Message</span><textarea name="obs" rows="2"></textarea></label><button>Send this sauna</button><p id="ok" role="status"></p></form></section>
+<footer><p>Heartwood Saunas Ltd, Glantwymyn, Machynlleth, Powys. <a href="mailto:info@heartwoodsaunas.com">info@heartwoodsaunas.com</a> <a href="tel:+441654701101">+44 (0)1654 701 101</a></p><p>This page is a proposal made by an independent developer, not the official website. Models, sizes, prices and heat-up times to 70° are the ones published on heartwoodsaunas.com on 30 December 2026, including VAT; the temperatures in between are evenly spaced. The 3D models are drawn from the published plans and photographs. The garden, plank and ember pictures were generated. Fire: photograph by Heartwood. Other textures: Poly Haven.</p></footer>
+</main><script type="module" src="app.js"></script></body></html>
